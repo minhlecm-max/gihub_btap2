@@ -1,0 +1,7 @@
+các thuộc tính trong thẻ, ví dụ: <h1 tiltle = " Đây là tiêu đề"> Attribute?</h1> thì đây là attribute 
+href - tạo liên kết giá trị URL đến trang web khác
+
+- Về CSS có thể được viết với 3 cách:
+    + Internal: viết bên trong code của html
+    + External: tạo một file .css và liên kết với html qua <link>
+    + Inline: viết thẳng vào trong thuộc tính đó
